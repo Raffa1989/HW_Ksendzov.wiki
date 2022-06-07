@@ -50,12 +50,64 @@
 
 ## Что такое ядро браузера (браузерный движок)
 **Полезная ссылка по теме**
-
 > * [Браузер != Браузерный движок](https://habr.com/ru/post/349512/)
 
 **Браузерный движок** — представляет собой программу, преобразующую содержимое веб-страниц и информацию о форматировании в интерактивное изображение форматированного содержимого на экране. 
 
 ***
+
+## Какие браузеры какиие ядра используют
+**Полезная ссылка по теме**
+> * [Движки браузеров](https://www.ph4.ru/browser_engines.php)
+
+**Браузеры на движке WebKit**
+Движок с открытым кодом, который разрабатывается Apple Computer.
+
+1. [Safari](http://www.apple.com/ru/safari/)
+1. [Konqueror](http://www.konqueror.org/)
+
+**Браузеры на движке Blink**
+Создан на основе WebKit, Blink используется для браузера Chromium и как следствие для его производных.
+
+1. [Chromium](http://www.chromium.org/)
+1. [Google Chrome](https://www.google.ru/chrome)
+1. [Яндекс.Браузер](http://www.browser.yandex.ru/)
+1. [Opera](http://ru.opera.com/)
+1. [Vivaldi](http://vivaldi.com/)
+1. [Microsoft Edge](http://www.browser.yandex.ru/)
+
+**Браузеры на движке Gecko**
+Движок с открытым кодом Gecko разработан Mozilla Foundation.
+
+1. [Mozilla Firefox](http://mozilla-russia.org/products/firefox/)
+1. [SeaMonkey](http://mozilla-russia.org/products/seamonkey/)
+1. [Avant Browser](http://www.avantbrowser.com/)
+1. [K-Meleon](http://kmeleonbrowser.org/)
+1. [Netscape Browser](http://browser.netscape.com/) (использует как Gecko, так и Trident)
+
+**Браузеры на движке KHTML**
+Движок с открытым кодом, разработанный в рамках KDE, послужил основой для WebKit.
+
+1. [Konqueror](http://www.konqueror.org/)
+1. [ABrowse](http://www.syllable.org/)
+
+**Браузеры на движке Trident**
+Microsoft переходит на Blink.
+Trident разработан Microsoft для Internet Explorer.
+
+1. [Internet Explorer](http://windows.microsoft.com/ru-RU/internet-explorer/products/ie/home)
+1. [Maxthon](http://www.maxthon2.ru/) (прежде известный как MyIE2)
+1. [Slim Browser](http://www.slimbrowser.net/)
+1. [GreenBrowser](http://www.morequick.com/indexen.htm)
+
+**Браузер на движке Presto - более не используется**
+Opera перешла на движок Blink.
+Движок Opera (Presto) лицензирован Adobe и интегрирован в пакет Adobe Creative Suite.
+
+1. [Opera](http://ru.opera.com/)
+
+
+
 
 
 
