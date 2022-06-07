@@ -63,48 +63,67 @@
 **Браузеры на движке WebKit**
 Движок с открытым кодом, который разрабатывается Apple Computer.
 
-1. [Safari](http://www.apple.com/ru/safari/)
-1. [Konqueror](http://www.konqueror.org/)
+* [Safari](http://www.apple.com/ru/safari/)
+* [Konqueror](http://www.konqueror.org/)
 
 **Браузеры на движке Blink**
 Создан на основе WebKit, Blink используется для браузера Chromium и как следствие для его производных.
 
-1. [Chromium](http://www.chromium.org/)
-1. [Google Chrome](https://www.google.ru/chrome)
-1. [Яндекс.Браузер](http://www.browser.yandex.ru/)
-1. [Opera](http://ru.opera.com/)
-1. [Vivaldi](http://vivaldi.com/)
-1. [Microsoft Edge](http://www.browser.yandex.ru/)
+* [Chromium](http://www.chromium.org/)
+* [Google Chrome](https://www.google.ru/chrome)
+* [Яндекс.Браузер](http://www.browser.yandex.ru/)
+* [Opera](http://ru.opera.com/)
+* [Vivaldi](http://vivaldi.com/)
+* [Microsoft Edge](http://www.browser.yandex.ru/)
 
 **Браузеры на движке Gecko**
 Движок с открытым кодом Gecko разработан Mozilla Foundation.
 
-1. [Mozilla Firefox](http://mozilla-russia.org/products/firefox/)
-1. [SeaMonkey](http://mozilla-russia.org/products/seamonkey/)
-1. [Avant Browser](http://www.avantbrowser.com/)
-1. [K-Meleon](http://kmeleonbrowser.org/)
-1. [Netscape Browser](http://browser.netscape.com/) (использует как Gecko, так и Trident)
+* [Mozilla Firefox](http://mozilla-russia.org/products/firefox/)
+* [SeaMonkey](http://mozilla-russia.org/products/seamonkey/)
+* [Avant Browser](http://www.avantbrowser.com/)
+* [K-Meleon](http://kmeleonbrowser.org/)
+* [Netscape Browser](http://browser.netscape.com/) (использует как Gecko, так и Trident)
 
 **Браузеры на движке KHTML**
 Движок с открытым кодом, разработанный в рамках KDE, послужил основой для WebKit.
 
-1. [Konqueror](http://www.konqueror.org/)
-1. [ABrowse](http://www.syllable.org/)
+* [Konqueror](http://www.konqueror.org/)
+* [ABrowse](http://www.syllable.org/)
 
 **Браузеры на движке Trident**
 Microsoft переходит на Blink.
 Trident разработан Microsoft для Internet Explorer.
 
-1. [Internet Explorer](http://windows.microsoft.com/ru-RU/internet-explorer/products/ie/home)
-1. [Maxthon](http://www.maxthon2.ru/) (прежде известный как MyIE2)
-1. [Slim Browser](http://www.slimbrowser.net/)
-1. [GreenBrowser](http://www.morequick.com/indexen.htm)
+* [Internet Explorer](http://windows.microsoft.com/ru-RU/internet-explorer/products/ie/home)
+* [Maxthon](http://www.maxthon2.ru/) (прежде известный как MyIE2)
+* [Slim Browser](http://www.slimbrowser.net/)
+* [GreenBrowser](http://www.morequick.com/indexen.htm)
 
 **Браузер на движке Presto - более не используется**
 Opera перешла на движок Blink.
 Движок Opera (Presto) лицензирован Adobe и интегрирован в пакет Adobe Creative Suite.
 
-1. [Opera](http://ru.opera.com/)
+* [Opera](http://ru.opera.com/)
+
+***
+
+## Что такое API
+**Полезные ссылки по теме**
+> * [API простыми словами](https://secretmag.ru/enciklopediya/chto-takoe-api-obyasnyaem-prostymi-slovami.htm)
+> * [Что такое API (статья на Хабре)](https://habr.com/ru/post/464261/)
+
+**API (Application Programming Interface — программный интерфейс приложения, или интерфейс программирования приложений)** — специальный протокол для взаимодействия компьютерных программ, который позволяет использовать функции одного приложения внутри другого                
+
+API отвечает на вопрос “Как ко мне, к моей системе можно обратиться?”, и включает в себя:
+* саму операцию, которую мы можем выполнить
+* данные, которые поступают на вход
+* данные, которые оказываются на выходе (контент данных или сообщение об ошибке)
+
+API — это набор функций. Это может быть одна функция, а может быть много
+
+
+
 
 
 
